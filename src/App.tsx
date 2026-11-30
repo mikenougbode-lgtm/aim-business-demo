@@ -34,7 +34,7 @@ export default function App() {
   }, []);
   const go = (t: Tab) => { location.hash = t; setTab(t); window.scrollTo(0, 0); };
 
-  if (!ready) return <div className="splash"><img src="/logo.svg" alt="AIM Business" width={72} height={72} /></div>;
+  if (!ready) return <div className="splash"><img src={import.meta.env.BASE_URL + 'aim-mark.png'} alt="AIM Business" width={96} height={96} /></div>;
 
   return (
     <div className="app">

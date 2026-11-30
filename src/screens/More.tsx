@@ -80,7 +80,10 @@ export default function More() {
           ))}
         </section>
 
-        <p className="foot">AIM Business 0.1 · Arnold International Mobility, Côte d'Ivoire</p>
+        <div className="card brand">
+          <img src={import.meta.env.BASE_URL + 'aim-logo.png'} alt="AIM, Arnold International Mobility" />
+          <small>AIM Business 0.1 · une solution Arnold International Mobility, Côte d'Ivoire</small>
+        </div>
       </div>
       <Toast text={toast} />
     </>

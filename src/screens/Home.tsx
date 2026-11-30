@@ -43,7 +43,7 @@ export default function Home({ go, openAssistant }: { go: (t: Tab) => void; open
     <>
       <Header>
         <div className="hd-top">
-          <img src="/logo.svg" alt="" width={28} height={28} />
+          <img src={import.meta.env.BASE_URL + 'aim-mark.png'} alt="AIM" width={30} height={30} />
           <small>{data.shop}</small>
         </div>
         <p className="hello">{hour < 18 ? 'Bonjour' : 'Bonsoir'} {data.owner}</p>

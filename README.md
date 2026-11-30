@@ -37,13 +37,17 @@ src/
   util.ts        format FCFA, liens WhatsApp
   screens/       Accueil, Vendre, Stock, Clients, Assistant, Plus
   styles.css     charte E2 « Ivoire jade »
-public/logo.svg  logo provisoire, à remplacer par le logo officiel AIM
+public/          logo AIM (aim-logo.png, aim-mark.png) et icônes d'application
 ```
 
 ## Prochaines étapes
 
-1. Logo officiel et icônes d'application.
-2. Serveur AIM : comptes, synchronisation entre appareils, sauvegarde automatique.
-3. Encaissement mobile money réel via un agrégateur agréé.
-4. Assistant connecté à un modèle d'IA (langues locales, lecture de photos de cahiers).
-5. Lot 2 : RH et paie (CNPS), comptabilité SYSCOHADA.
+1. Serveur AIM : comptes, synchronisation entre appareils, sauvegarde automatique.
+2. Encaissement mobile money réel via un agrégateur agréé.
+3. Assistant connecté à un modèle d'IA (langues locales, lecture de photos de cahiers).
+4. Lot 2 : RH et paie (CNPS), comptabilité SYSCOHADA.
+
+## Mise en ligne
+
+Chaque envoi sur `main` publie automatiquement l'application sur GitHub Pages :
+https://mikenougbode-lgtm.github.io/aim-business-demo/
